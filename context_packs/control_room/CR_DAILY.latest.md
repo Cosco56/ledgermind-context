@@ -1,10 +1,10 @@
-## CR_DAILY v1 — 2026-12-09 (UTC=2026-12-09T19:17:04.0854439Z)
+## CR_DAILY v1 — 2026-12-09 (UTC=2026-12-09T19:32:05.2943055Z)
 
 ### Core Status
 - NOWRITE_PRESENT=True
 - IBGW_RUNNING=False 4002_LISTEN=False sensor=inline_probe ageSec=0 (pid= session=)
 - DATAQ: mw=OPEN dhs=FAIL allow=False reason=data_health_status=FAIL
-- PRICES: ok=True ageMin=19.3112591683333 miss=0
+- PRICES: ok=True ageMin=4.297297905 miss=0
 - TRUTH: allow_new_orders=False reduce_only=True reason=nowrite_lock
 - RISK: ok=True status=pass reasons= trade_days_30d=22
 - MLR: ok=True source_gate=tx_micro_policy_gate source_reason=
@@ -22,11 +22,11 @@
 - E: freeGB=44.7 freePct=2.4 label=LM-Data
 
 ### Tasks
-- RunningCount=7
+- RunningCount=9
 - Fails24hCount=5
+  - FAIL task=LM-IB-QuotesSnapshot-1m rc=2 lastRunUtc=2026-12-09T19:32:01.0000000Z
+  - FAIL task=LM-IBGW-Start-User-OnLogon rc=1 lastRunUtc=2026-12-09T19:29:10.0000000Z
   - FAIL task=LM-Project-Versioned-Backup-Daily rc=2147946720 lastRunUtc=2026-12-09T19:17:24.0000000Z
-  - FAIL task=LM-IB-QuotesSnapshot-1m rc=2 lastRunUtc=2026-12-09T19:17:01.0000000Z
-  - FAIL task=LM-IBGW-Start-User-OnLogon rc=1 lastRunUtc=2026-12-09T19:12:09.0000000Z
   - FAIL task=LM-EOD-UploadKit-OnStart rc=3 lastRunUtc=2026-12-09T09:28:50.0000000Z
   - FAIL task=LM-EOD-UploadKit-2357 rc=3 lastRunUtc=2026-12-08T21:57:01.0000000Z
 
