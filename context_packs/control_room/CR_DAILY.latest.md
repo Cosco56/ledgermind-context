@@ -1,10 +1,10 @@
-## CR_DAILY v1 — 2026-12-09 (UTC=2026-12-09T09:02:02.4208500Z)
+## CR_DAILY v1 — 2026-12-09 (UTC=2026-12-09T09:17:37.5723246Z)
 
 ### Core Status
 - NOWRITE_PRESENT=True
-- IBGW_RUNNING=False 4002_LISTEN=False sensor=inline_probe ageSec=0 (pid= session=)
+- IBGW_RUNNING=True 4002_LISTEN=False sensor=inline_probe ageSec=0 (pid=12216 session=0)
 - DATAQ: mw=CLOSED dhs=CAUTION allow=False reason=market_window=CLOSED
-- PRICES: ok=True ageMin=4.15703619333333 miss=0
+- PRICES: ok=True ageMin=14.1967750666667 miss=0
 - TRUTH: allow_new_orders=False reduce_only=True reason=nowrite_lock
 - RISK: ok=True status=pass reasons= trade_days_30d=22
 - MLR: ok=True source_gate=tx_micro_policy_gate source_reason=
@@ -17,14 +17,23 @@
 
 ### Volumes
 - B: freeGB=4 freePct=99.4 label=BIOS
-- C: freeGB=702.2 freePct=75.5 label=: DATA
+- C: freeGB=704 freePct=75.6 label=: DATA
 - D: freeGB=826.8 freePct=89.1 label=DATA
 - E: freeGB=45.4 freePct=2.4 label=LM-Data
 
 ### Tasks
-- RunningCount=3
-- Fails24hCount=1
-  - FAIL task=LM-EOD-UploadKit-2357 rc=3 lastRunUtc=2026-12-08T21:57:01.0000000Z
+- RunningCount=32
+- Fails24hCount=10
+  - FAIL task=LM-Freshness-Sentinel-1m rc=267014 lastRunUtc=2026-12-09T09:17:12.0000000Z
+  - FAIL task=LM-DataQ-RecencyPreOpen-5m rc=267014 lastRunUtc=2026-12-09T09:16:01.0000000Z
+  - FAIL task=LM-Ops-ControlRoom-5m rc=267014 lastRunUtc=2026-12-09T09:16:01.0000000Z
+  - FAIL task=LM-RiskLimits-Gate-5m rc=267014 lastRunUtc=2026-12-09T09:16:01.0000000Z
+  - FAIL task=LM-TX-Attrib-BrokerFills-5m rc=267014 lastRunUtc=2026-12-09T09:16:01.0000000Z
+  - FAIL task=LM-TXMicro-RiskStop-TradeDaysPostfix-5m rc=267014 lastRunUtc=2026-12-09T09:16:01.0000000Z
+  - FAIL task=LM-ControlRoom-Build-5m rc=2147943515 lastRunUtc=2026-12-09T09:15:02.0000000Z
+  - FAIL task=LM-DataQ-ContractGate-5m rc=2147943515 lastRunUtc=2026-12-09T09:15:02.0000000Z
+  - FAIL task=LM-DataQ-PricesTruth-Refresh-5m rc=2147943515 lastRunUtc=2026-12-09T09:15:02.0000000Z
+  - FAIL task=LM-TX-Attrib-Latency-5m rc=2147943515 lastRunUtc=2026-12-09T09:15:02.0000000Z
 
 ### Notes (manual)
 # NOTES
