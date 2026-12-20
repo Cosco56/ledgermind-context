@@ -1,10 +1,10 @@
-## CR_DAILY v1 — 2026-12-20 (UTC=2026-12-20T09:02:04.7509729Z)
+## CR_DAILY v1 — 2026-12-20 (UTC=2026-12-20T09:17:38.8339454Z)
 
 ### Core Status
 - NOWRITE_PRESENT=True
-- IBGW_RUNNING=False 4002_LISTEN=False sensor=inline_probe ageSec=0 (pid= session=)
+- IBGW_RUNNING=True 4002_LISTEN=False sensor=inline_probe ageSec=0 (pid=29008 session=0)
 - DATAQ: mw=CLOSED dhs=FAIL allow=False reason=market_window=CLOSED
-- PRICES: ok=True ageMin=384004.21425635 miss=0
+- PRICES: ok=True ageMin=384023.77565885 miss=0
 - TRUTH: allow_new_orders=False reduce_only=True reason=nowrite_lock
 - RISK: ok=True status=pass reasons= trade_days_30d=21
 - MLR: ok=True source_gate=tx_micro_policy_gate source_reason=
@@ -17,13 +17,19 @@
 
 ### Volumes
 - B: freeGB=4 freePct=99.4 label=BIOS
-- C: freeGB=629 freePct=67.6 label=: DATA
+- C: freeGB=631.8 freePct=67.9 label=: DATA
 - D: freeGB=718.5 freePct=77.5 label=DATA
 - E: freeGB=43.2 freePct=2.3 label=LM-Data
 
 ### Tasks
-- RunningCount=5
-- Fails24hCount=1
+- RunningCount=13
+- Fails24hCount=7
+  - FAIL task=LM-TX-Recon-LedgerSnapshot-1m rc=2147946720 lastRunUtc=2026-12-20T09:19:45.0000000Z
+  - FAIL task=LM-TX-Recon-BrokerSnapshot-1m rc=2147946720 lastRunUtc=2026-12-20T09:19:44.0000000Z
+  - FAIL task=LM-TX-Recon-ExportsWriter-1m rc=2147946720 lastRunUtc=2026-12-20T09:19:01.0000000Z
+  - FAIL task=LM-Ops-ObservabilitySmoke-5m rc=1 lastRunUtc=2026-12-20T09:17:57.0000000Z
+  - FAIL task=LM-DataQ-RecencyPreOpen-5m rc=267014 lastRunUtc=2026-12-20T09:16:01.0000000Z
+  - FAIL task=LM-DataQ-PricesTruth-Refresh-5m rc=267014 lastRunUtc=2026-12-20T09:15:01.0000000Z
   - FAIL task=LM-EOD-UploadKit-2357 rc=3 lastRunUtc=2026-12-19T21:57:01.0000000Z
 
 ### Notes (manual)
