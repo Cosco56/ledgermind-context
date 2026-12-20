@@ -1,10 +1,10 @@
-## CR_DAILY v1 — 2026-12-20 (UTC=2026-12-20T11:17:04.7728503Z)
+## CR_DAILY v1 — 2026-12-20 (UTC=2026-12-20T11:32:04.5486922Z)
 
 ### Core Status
 - NOWRITE_PRESENT=True
 - IBGW_RUNNING=False 4002_LISTEN=False sensor=inline_probe ageSec=0 (pid= session=)
 - DATAQ: mw=CLOSED dhs=FAIL allow=False reason=market_window=CLOSED
-- PRICES: ok=True ageMin=384139.216508632 miss=0
+- PRICES: ok=True ageMin=384154.209125405 miss=0
 - TRUTH: allow_new_orders=False reduce_only=True reason=nowrite_lock
 - RISK: ok=True status=pass reasons= trade_days_30d=21
 - MLR: ok=True source_gate=tx_micro_policy_gate source_reason=
@@ -17,7 +17,7 @@
 
 ### Volumes
 - B: freeGB=4 freePct=99.4 label=BIOS
-- C: freeGB=638.9 freePct=68.7 label=: DATA
+- C: freeGB=638.7 freePct=68.6 label=: DATA
 - D: freeGB=718.4 freePct=77.5 label=DATA
 - E: freeGB=43.2 freePct=2.3 label=LM-Data
 
