@@ -1,13 +1,13 @@
-## CR_DAILY v1 — 2026-12-23 (UTC=2026-12-23T21:02:04.8741509Z)
+## CR_DAILY v1 — 2026-12-23 (UTC=2026-12-23T21:17:04.5691653Z)
 
 ### Core Status
 - NOWRITE_PRESENT=True
 - IBGW_RUNNING=False 4002_LISTEN=False sensor=inline_probe ageSec=0 (pid= session=)
 - DATAQ: mw=OPEN dhs=FAIL allow=False reason=data_health_status=FAIL
-- PRICES: ok=True ageMin=2.75873664333333 miss=0
+- PRICES: ok=True ageMin=389059.254647203 miss=0
 - TRUTH: allow_new_orders=False reduce_only=True reason=nowrite_lock
 - RISK: ok=True status=pass reasons= trade_days_30d=23
-- MLR: ok=False source_gate=tx_micro_policy_gate source_reason=
+- MLR: ok=True source_gate=tx_micro_policy_gate source_reason=
 
 ### System
 - CPU=Intel(R) Core(TM) i7-14700F Cores=20 LP=28
@@ -22,11 +22,11 @@
 - E: freeGB=43.2 freePct=2.3 label=LM-Data
 
 ### Tasks
-- RunningCount=7
+- RunningCount=6
 - Fails24hCount=4
-  - FAIL task=LM-IBGW-Start-User-OnLogon rc=1 lastRunUtc=2026-12-23T21:02:08.0000000Z
-  - FAIL task=LM-IB-QuotesSnapshot-1m rc=2 lastRunUtc=2026-12-23T21:02:01.0000000Z
-  - FAIL task=LM-ChatStartPack-15m rc=1 lastRunUtc=2026-12-23T20:50:01.0000000Z
+  - FAIL task=LM-IB-QuotesSnapshot-1m rc=2 lastRunUtc=2026-12-23T21:17:01.0000000Z
+  - FAIL task=LM_MD_Refresh_OPEN_1m rc=2 lastRunUtc=2026-12-23T21:17:01.0000000Z
+  - FAIL task=LM-IBGW-Start-User-OnLogon rc=1 lastRunUtc=2026-12-23T21:14:10.0000000Z
   - FAIL task=LM-EOD-UploadKit-2357 rc=3 lastRunUtc=2026-12-22T21:57:01.0000000Z
 
 ### Notes (manual)
