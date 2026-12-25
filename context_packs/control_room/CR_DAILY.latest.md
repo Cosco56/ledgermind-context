@@ -1,10 +1,10 @@
-## CR_DAILY v1 — 2026-12-25 (UTC=2026-12-25T23:02:04.6664165Z)
+## CR_DAILY v1 — 2026-12-25 (UTC=2026-12-25T23:17:04.2586895Z)
 
 ### Core Status
 - NOWRITE_PRESENT=True
 - IBGW_RUNNING=False 4002_LISTEN=False sensor=inline_probe ageSec=0 (pid= session=)
 - DATAQ: mw=HOLIDAY dhs=FAIL allow=False reason=market_window=HOLIDAY
-- PRICES: ok=True ageMin=392044.21167379 miss=0
+- PRICES: ok=True ageMin=392059.219676197 miss=0
 - TRUTH: allow_new_orders=False reduce_only=True reason=nowrite_lock
 - RISK: ok=True status=pass reasons= trade_days_30d=22
 - MLR: ok=True source_gate=tx_micro_policy_gate source_reason=
