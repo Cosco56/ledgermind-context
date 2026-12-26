@@ -1,13 +1,13 @@
-## CR_DAILY v1 — 2026-12-26 (UTC=2026-12-26T21:17:04.3221418Z)
+## CR_DAILY v1 — 2026-12-26 (UTC=2026-12-26T21:32:04.4284475Z)
 
 ### Core Status
 - NOWRITE_PRESENT=True
 - IBGW_RUNNING=False 4002_LISTEN=False sensor=inline_probe ageSec=0 (pid= session=)
 - DATAQ: mw=CLOSED dhs=FAIL allow=False reason=market_window=CLOSED
-- PRICES: ok=True ageMin=393379.230437813 miss=0
+- PRICES: ok=True ageMin=393394.21706325 miss=0
 - TRUTH: allow_new_orders=False reduce_only=True reason=nowrite_lock
 - RISK: ok=True status=pass reasons= trade_days_30d=22
-- MLR: ok=False source_gate=tx_micro_policy_gate source_reason=
+- MLR: ok=True source_gate=tx_micro_policy_gate source_reason=
 
 ### System
 - CPU=Intel(R) Core(TM) i7-14700F Cores=20 LP=28
@@ -16,6 +16,10 @@
 - Power=Power Scheme GUID: 17bccb59-a850-4fd0-b768-b162ef063876  (Ultimate Performance (LM))
 
 ### Volumes
+- B: freeGB=4 freePct=99.4 label=BIOS
+- C: freeGB=637.6 freePct=68.5 label=: DATA
+- D: freeGB=717 freePct=77.3 label=DATA
+- E: freeGB=43.2 freePct=2.3 label=LM-Data
 
 ### Tasks
 - RunningCount=4
