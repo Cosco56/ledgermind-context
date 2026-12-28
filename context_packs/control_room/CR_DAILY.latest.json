@@ -1,7 +1,7 @@
 {
   "marker": "LM_AUTONOMY_HARDENING_PACK_V1",
   "schema": "lm.control_room.daily.v1",
-  "ts_utc": "2026-12-28T12:32:04.3084268Z",
+  "ts_utc": "2026-12-28T12:47:04.4624876Z",
   "host": "DESKTOP-08IU10H",
   "nowrite_present": true,
   "ibgw": {
@@ -14,7 +14,7 @@
   "ibgw_4002_listen_meta": {
     "source": "inline_probe",
     "source_path": null,
-    "source_generated_utc": "2026-12-28T12:32:04.3084268Z",
+    "source_generated_utc": "2026-12-28T12:47:04.4624876Z",
     "source_age_sec": 0,
     "source_state": "inline_probe",
     "sensor_value": null,
@@ -39,7 +39,7 @@
       "DriveLetter": "C",
       "FileSystemLabel": ": DATA",
       "Size": 999215329280,
-      "SizeRemaining": 680444846080
+      "SizeRemaining": 680445796352
     },
     {
       "DriveLetter": "D",
@@ -127,7 +127,7 @@
         "MSFT"
       ]
     },
-    "updated_utc": "2026-12-28T12:31:21.7888877Z",
+    "updated_utc": "2026-12-28T12:46:21.8386477Z",
     "status": "OFF",
     "allow_new_trades": false,
     "reasons": [
@@ -144,7 +144,7 @@
     "top_reason": "openready_v2|market_window!=OPEN",
     "recency_gate": {
       "path": "C:\\ledgermind\\data\\dataq\\recency\\recency_gate.latest.json",
-      "updated_utc": "2026-12-28T12:31:02.9263641Z",
+      "updated_utc": "2026-12-28T12:46:03.0483807Z",
       "age_sec": 19.0,
       "status": "OFF",
       "open_recency_ready_eff": false,
@@ -155,7 +155,7 @@
     "timefmt_fix_writeatomic": "LM_POST_WRITEATOMIC_UTCZ_v1",
     "market_open_utc": "2026-12-28T14:30:00Z",
     "market_close_utc": "2026-12-28T21:00:00Z",
-    "now_utc": "2026-12-28T12:31:21Z",
+    "now_utc": "2026-12-28T12:46:22Z",
     "timefmt_fix_final": "LM_DATAQ_UTCZ_EXITFINAL_v1",
     "contract_gate": {
       "ok": true,
@@ -170,16 +170,16 @@
       },
       "file": {
         "path": "C:\\ledgermind\\data\\lm\\quality\\gates\\dataq_contract_gate.latest.json",
-        "sha256": "7F6320F08E96794999B994B2908F4928BAFDCA26BEE287941C278046DAE9615C",
-        "lw_utc": "2026-12-28T12:30:03.8480500Z",
+        "sha256": "25C567BE0E1E98AE01ACC6B1C6FBF3469BB8DBF1C9ABD5A79D16E062366F9DA7",
+        "lw_utc": "2026-12-28T12:45:03.8339487Z",
         "bytes": 1080
       }
     }
   },
   "prices_gate": {
     "gate": "lm.dataq.prices",
-    "generated_at": "2026-12-28T14:29:21.092584+02:00",
-    "generated_utc": "2026-12-28T12:29:21.093886Z",
+    "generated_at": "2026-12-28T14:44:20.9881414+02:00",
+    "generated_utc": "2026-12-28T12:44:20.9893496Z",
     "business_date": "2026-12-28",
     "market_tz": "Eastern Standard Time",
     "ok": true,
@@ -188,7 +188,7 @@
     "prices_source": {
       "mode": "prices_probe_log",
       "path": "C:\\ProgramData\\LM\\txmicro\\prices\\lm_txmicro_autoprices.script.log",
-      "age_min": 2.750689873333333,
+      "age_min": 17.749012236666665,
       "max_age_min": 180.0,
       "seen_symbols": 3,
       "required_symbols": 3,
@@ -210,7 +210,7 @@
     "reasons": []
   },
   "truth_gate": {
-    "generated_utc": "2026-12-28T12:31:13.3439996Z",
+    "generated_utc": "2026-12-28T12:46:13.5921991Z",
     "status": "pass",
     "allow_new_orders": false,
     "allow": false,
@@ -220,7 +220,7 @@
   },
   "risk_stop": {
     "schema": "tx_micro_risk_stop.v3",
-    "generated_utc": "2026-12-28T12:32:04.1607272Z",
+    "generated_utc": "2026-12-28T12:47:04.2603017Z",
     "enabled": true,
     "status": "pass",
     "ok": true,
@@ -230,14 +230,12 @@
     "reasons": [],
     "warnings": [],
     "inputs": {
-      "date_col": "business_date",
       "pnl_col": "pnl_usd",
-      "pnl_csv": "C:\\ledgermind\\data\\tx\\history\\tx_micro_daily.pnl_from_bridge.csv",
-      "policy": "C:\\ledgermind\\config\\tx_micro_risk_stop_policy.v3.json"
+      "date_col": "business_date",
+      "policy": "C:\\ledgermind\\config\\tx_micro_risk_stop_policy.v3.json",
+      "pnl_csv": "C:\\ledgermind\\data\\tx\\history\\tx_micro_daily.pnl_from_bridge.csv"
     },
     "thresholds": {
-      "capital_usd": 5000.0,
-      "max_recency_days": 7,
       "thresholds": {
         "min_trade_days_30d": 10,
         "max_consec_loss_days": 4,
@@ -252,28 +250,30 @@
         "max_drawdown_30d_pct": 0.06,
         "max_loss_streak_days": 5,
         "max_recency_days": 4
-      }
+      },
+      "capital_usd": 5000.0,
+      "max_recency_days": 7
     },
     "metrics": {
-      "recency_days": 3.606,
-      "pnl_1d": 0.0,
       "consec_loss_days": 0,
+      "pnl_1d": 0.0,
+      "recency_days": 3.616,
+      "pnl_30d": 0.0,
+      "dd_30d_pct": 0.0,
+      "pnl_30d_pct": 0.0,
       "dd_30d": 0.0,
-      "last_dt_utc": "2026-12-24T22:00:00Z",
+      "pnl_7d": 0.0,
       "trade_days_30d": 20,
       "pnl_7d_pct": 0.0,
-      "dd_30d_pct": 0.0,
-      "pnl_30d": 0.0,
-      "pnl_1d_pct": 0.0,
-      "pnl_7d": 0.0,
-      "pnl_30d_pct": 0.0
+      "last_dt_utc": "2026-12-24T22:00:00Z",
+      "pnl_1d_pct": 0.0
     }
   },
   "micro_live_ready": {
     "marker": "LM_AUTONOMY_HARDENING_PACK_V1",
     "schema": "micro_live_ready_gate_v5",
-    "generated_utc": "2026-12-28T12:29:04.7798138Z",
-    "refreshed_utc": "2026-12-28T12:29:04.7798138Z",
+    "generated_utc": "2026-12-28T12:44:04.7684353Z",
+    "refreshed_utc": "2026-12-28T12:44:04.7684353Z",
     "host": "DESKTOP-08IU10H",
     "allow_micro_live": true,
     "ok": true,
@@ -294,12 +294,12 @@
       "source_reason": null,
       "source_status": "pass",
       "source_ok": true,
-      "source_generated_utc": "12/28/2026 12:30:05",
+      "source_generated_utc": "12/28/2026 12:40:05",
       "source_reasons": null,
       "backward_compat": "existing_reasons_preserved"
     }
   },
-  "pnl_card_lwutc": "2026-12-28T12:28:23.7686241Z",
+  "pnl_card_lwutc": "2026-12-28T12:43:23.7713737Z",
   "tasks_running": [
     "LM-CR-GitHubSync-15m",
     "LM-Freshness-Sentinel-1m",
@@ -326,8 +326,8 @@
     },
     "file": {
       "path": "C:\\ledgermind\\data\\lm\\quality\\gates\\dataq_contract_gate.latest.json",
-      "sha256": "7F6320F08E96794999B994B2908F4928BAFDCA26BEE287941C278046DAE9615C",
-      "lw_utc": "2026-12-28T12:30:03.8480500Z",
+      "sha256": "25C567BE0E1E98AE01ACC6B1C6FBF3469BB8DBF1C9ABD5A79D16E062366F9DA7",
+      "lw_utc": "2026-12-28T12:45:03.8339487Z",
       "bytes": 1080
     }
   }
