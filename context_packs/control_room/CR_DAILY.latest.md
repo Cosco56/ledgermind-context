@@ -1,10 +1,10 @@
-## CR_DAILY v1 — 2027-01-01 (UTC=2027-01-01T23:02:04.9432198Z)
+## CR_DAILY v1 — 2027-01-01 (UTC=2027-01-01T23:17:04.6124089Z)
 
 ### Core Status
 - NOWRITE_PRESENT=True
 - IBGW_RUNNING=False 4002_LISTEN=False sensor=inline_probe ageSec=0 (pid= session=)
 - DATAQ: mw=HOLIDAY dhs=FAIL allow=False reason=market_window=HOLIDAY
-- PRICES: ok=True ageMin=402124.243434503 miss=0
+- PRICES: ok=True ageMin=402139.244176838 miss=0
 - TRUTH: allow_new_orders=False reduce_only=True reason=nowrite_lock
 - RISK: ok=True status=pass reasons= trade_days_30d=22
 - MLR: ok=True source_gate=tx_micro_policy_gate source_reason=
@@ -22,7 +22,7 @@
 - E: freeGB=43.2 freePct=2.3 label=LM-Data
 
 ### Tasks
-- RunningCount=5
+- RunningCount=4
 - Fails24hCount=1
   - FAIL task=LM-EOD-UploadKit-2357 rc=3 lastRunUtc=2027-01-01T21:57:01.0000000Z
 
