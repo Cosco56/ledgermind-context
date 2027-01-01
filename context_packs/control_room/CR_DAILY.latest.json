@@ -1,7 +1,7 @@
 {
   "marker": "LM_AUTONOMY_HARDENING_PACK_V1",
   "schema": "lm.control_room.daily.v1",
-  "ts_utc": "2027-01-01T10:02:04.6450133Z",
+  "ts_utc": "2027-01-01T10:17:04.0890674Z",
   "host": "DESKTOP-08IU10H",
   "nowrite_present": true,
   "ibgw": {
@@ -14,7 +14,7 @@
   "ibgw_4002_listen_meta": {
     "source": "inline_probe",
     "source_path": null,
-    "source_generated_utc": "2027-01-01T10:02:04.6450133Z",
+    "source_generated_utc": "2027-01-01T10:17:04.0890674Z",
     "source_age_sec": 0,
     "source_state": "inline_probe",
     "sensor_value": null,
@@ -39,13 +39,13 @@
       "DriveLetter": "C",
       "FileSystemLabel": ": DATA",
       "Size": 999215329280,
-      "SizeRemaining": 680763305984
+      "SizeRemaining": 680527929344
     },
     {
       "DriveLetter": "D",
       "FileSystemLabel": "DATA",
       "Size": 995907072000,
-      "SizeRemaining": 768491298816
+      "SizeRemaining": 768450527232
     },
     {
       "DriveLetter": "E",
@@ -127,7 +127,7 @@
         "MSFT"
       ]
     },
-    "updated_utc": "2027-01-01T10:01:21.522219Z",
+    "updated_utc": "2027-01-01T10:16:21.712396Z",
     "status": "OFF",
     "allow_new_trades": false,
     "reasons": [
@@ -144,7 +144,7 @@
     "top_reason": "openready_v2|market_window!=OPEN",
     "recency_gate": {
       "path": "C:\\ledgermind\\data\\dataq\\recency\\recency_gate.latest.json",
-      "updated_utc": "2027-01-01T10:01:02.7812893Z",
+      "updated_utc": "2027-01-01T10:16:03.0849606Z",
       "age_sec": 19.0,
       "status": "OFF",
       "open_recency_ready_eff": false,
@@ -155,7 +155,7 @@
     "timefmt_fix_writeatomic": "LM_POST_WRITEATOMIC_UTCZ_v1",
     "market_open_utc": "2027-01-01T14:30:00Z",
     "market_close_utc": "2027-01-01T21:00:00Z",
-    "now_utc": "2027-01-01T10:01:21Z",
+    "now_utc": "2027-01-01T10:16:21Z",
     "timefmt_fix_final": "LM_DATAQ_UTCZ_EXITFINAL_v1",
     "contract_gate": {
       "ok": true,
@@ -170,16 +170,16 @@
       },
       "file": {
         "path": "C:\\ledgermind\\data\\lm\\quality\\gates\\dataq_contract_gate.latest.json",
-        "sha256": "D15AE5700A0624DB0F560D4CCF0EE9B9EF6C3FE49A2CA58B5D28DF58460E0EE2",
-        "lw_utc": "2027-01-01T10:00:04.3698383Z",
+        "sha256": "53BA37A502D42C1BDEAA85315D7AE15335966989DE44953B4703EA918B3D8DD5",
+        "lw_utc": "2027-01-01T10:15:04.2310442Z",
         "bytes": 1080
       }
     }
   },
   "prices_gate": {
     "gate": "lm.dataq.prices",
-    "generated_at": "2027-01-01T11:59:21.4323913+02:00",
-    "generated_utc": "2027-01-01T09:59:21.4335983Z",
+    "generated_at": "2027-01-01T12:14:22.8747303+02:00",
+    "generated_utc": "2027-01-01T10:14:22.8761623Z",
     "business_date": "2027-01-01",
     "market_tz": "Eastern Standard Time",
     "ok": true,
@@ -188,7 +188,7 @@
     "prices_source": {
       "mode": "prices_probe_log",
       "path": "C:\\ProgramData\\LM\\txmicro\\prices\\lm_txmicro_autoprices.script.log",
-      "age_min": 2.7604580766666666,
+      "age_min": 17.784459331666667,
       "max_age_min": 180.0,
       "seen_symbols": 3,
       "required_symbols": 3,
@@ -210,7 +210,7 @@
     "reasons": []
   },
   "truth_gate": {
-    "generated_utc": "2027-01-01T10:01:13.0985983Z",
+    "generated_utc": "2027-01-01T10:16:13.2461473Z",
     "status": "pass",
     "allow_new_orders": false,
     "allow": false,
@@ -220,7 +220,7 @@
   },
   "risk_stop": {
     "schema": "tx_micro_risk_stop.v3",
-    "generated_utc": "2027-01-01T10:02:04.6469835Z",
+    "generated_utc": "2027-01-01T10:17:04.394004Z",
     "enabled": true,
     "status": "pass",
     "ok": true,
@@ -231,8 +231,8 @@
     "warnings": [],
     "inputs": {
       "date_col": "business_date",
-      "policy": "C:\\ledgermind\\config\\tx_micro_risk_stop_policy.v3.json",
       "pnl_csv": "C:\\ledgermind\\data\\tx\\history\\tx_micro_daily.pnl_from_bridge.csv",
+      "policy": "C:\\ledgermind\\config\\tx_micro_risk_stop_policy.v3.json",
       "pnl_col": "pnl_usd"
     },
     "thresholds": {
@@ -256,24 +256,24 @@
     },
     "metrics": {
       "last_dt_utc": "2026-12-30T22:00:00Z",
-      "recency_days": 1.501,
-      "pnl_30d": 0.0,
-      "consec_loss_days": 0,
-      "pnl_1d_pct": 0.0,
-      "dd_30d_pct": 0.0,
-      "pnl_30d_pct": 0.0,
-      "pnl_1d": 0.0,
-      "trade_days_30d": 22,
       "pnl_7d_pct": 0.0,
+      "pnl_30d": 0.0,
+      "dd_30d_pct": 0.0,
       "pnl_7d": 0.0,
-      "dd_30d": 0.0
+      "consec_loss_days": 0,
+      "pnl_1d": 0.0,
+      "dd_30d": 0.0,
+      "recency_days": 1.512,
+      "pnl_30d_pct": 0.0,
+      "trade_days_30d": 22,
+      "pnl_1d_pct": 0.0
     }
   },
   "micro_live_ready": {
     "marker": "LM_AUTONOMY_HARDENING_PACK_V1",
     "schema": "micro_live_ready_gate_v5",
-    "generated_utc": "2027-01-01T09:59:05.4271377Z",
-    "refreshed_utc": "2027-01-01T09:59:05.4271377Z",
+    "generated_utc": "2027-01-01T10:14:05.0915069Z",
+    "refreshed_utc": "2027-01-01T10:14:05.0915069Z",
     "host": "DESKTOP-08IU10H",
     "allow_micro_live": true,
     "ok": true,
@@ -285,7 +285,7 @@
       "policy_gate": "C:\\ledgermind\\data\\tx\\gates\\tx_micro_policy_gate.latest.json"
     },
     "meta": {
-      "pnl_card_age_min": 0.69,
+      "pnl_card_age_min": 0.67,
       "pnl_card_max_age_min": 45
     },
     "reason_meta": {
@@ -294,18 +294,16 @@
       "source_reason": null,
       "source_status": "pass",
       "source_ok": true,
-      "source_generated_utc": "01/01/2027 10:00:05",
+      "source_generated_utc": "01/01/2027 10:10:06",
       "source_reasons": null,
       "backward_compat": "existing_reasons_preserved"
     }
   },
-  "pnl_card_lwutc": "2027-01-01T09:58:24.3031842Z",
+  "pnl_card_lwutc": "2027-01-01T10:13:24.6486851Z",
   "tasks_running": [
     "LM-CR-GitHubSync-15m",
     "LM-Freshness-Sentinel-1m",
-    "LM-IBGW-PortWatchdog-1m",
-    "LM-OPEN-BarsEvidence-OPEN-1m",
-    "LM-TX-Recon-Orch-1m"
+    "LM-OPEN-BarsEvidence-OPEN-1m"
   ],
   "tasks_fails_24h": [
     {
@@ -327,8 +325,8 @@
     },
     "file": {
       "path": "C:\\ledgermind\\data\\lm\\quality\\gates\\dataq_contract_gate.latest.json",
-      "sha256": "D15AE5700A0624DB0F560D4CCF0EE9B9EF6C3FE49A2CA58B5D28DF58460E0EE2",
-      "lw_utc": "2027-01-01T10:00:04.3698383Z",
+      "sha256": "53BA37A502D42C1BDEAA85315D7AE15335966989DE44953B4703EA918B3D8DD5",
+      "lw_utc": "2027-01-01T10:15:04.2310442Z",
       "bytes": 1080
     }
   }
