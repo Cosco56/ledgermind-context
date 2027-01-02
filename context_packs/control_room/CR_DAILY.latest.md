@@ -1,13 +1,13 @@
-## CR_DAILY v1 — 2027-01-02 (UTC=2027-01-02T10:32:04.8359330Z)
+## CR_DAILY v1 — 2027-01-02 (UTC=2027-01-02T10:47:04.6183396Z)
 
 ### Core Status
 - NOWRITE_PRESENT=True
 - IBGW_RUNNING=False 4002_LISTEN=False sensor=inline_probe ageSec=0 (pid= session=)
 - DATAQ: mw=CLOSED dhs=FAIL allow=False reason=market_window=CLOSED
-- PRICES: ok=True ageMin=402814.258714882 miss=0
+- PRICES: ok=True ageMin=402829.249447495 miss=0
 - TRUTH: allow_new_orders=False reduce_only=True reason=nowrite_lock
 - RISK: ok=True status=pass reasons= trade_days_30d=22
-- MLR: ok=True source_gate=tx_micro_policy_gate source_reason=
+- MLR: ok=False source_gate=tx_micro_policy_gate source_reason=
 
 ### System
 - CPU=Intel(R) Core(TM) i7-14700F Cores=20 LP=28
